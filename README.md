@@ -7,21 +7,19 @@ Quick start (macOS / zsh):
 1. Create and activate a virtual environment (recommended):
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+uv venv
 ```
 
 2. Install dependencies:
 
 ```bash
-python -m pip install -U pip
-python -m pip install -r requirements.txt
+uv sync --locked
 ```
 
 3. Run the site:
 
 ```bash
-python main.py
+uv run main.py
 ```
 
 4. Open http://127.0.0.1:8000/products
@@ -49,4 +47,4 @@ Stop and remove containers:
 docker-compose down
 ```
 
-The service listens on port 8000 by default. Use `web-prod` in `docker-compose.yml` to run a non-mounted production variant on port 8001.
+The service listens on port 8000 by default.
