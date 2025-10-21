@@ -11,11 +11,3 @@ services:
       - .:/app:cached
     restart: unless-stopped
 
-  # optional: production variant without mounting source (useful for CI)
-  web-prod:
-    build: .
-    ports:
-      - "8001:8000"
-    environment:
-      - PYTHONUNBUFFERED=1
-    restart: unless-stopped
