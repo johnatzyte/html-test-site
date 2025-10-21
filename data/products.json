@@ -1,0 +1,3818 @@
+[
+  {
+    "id": "b1a7f9f2-1f3a-4b5a-9c7e-111111111111",
+    "sku": "MIR-ALP-100",
+    "name": "Alpine Mirrorless 100",
+    "description": "Compact mirrorless camera with 24MP sensor and 4K video.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": 799.0,
+    "inStock": true,
+    "stockQuantity": 18,
+    "brand": "Alpine",
+    "category": "Mirrorless Cameras",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.45,
+    "weightUnit": "kg",
+    "dimensions": {"length": 12.0, "width": 7.5, "height": 6.0, "unit": "cm"},
+    "tags": ["camera", "mirrorless", "4k", "24mp"],
+    "averageRating": 4.6,
+    "reviewCount": 134,
+    "gtin": "0009988776601"
+  },
+  {
+    "id": "c2b8a7d3-2b4b-4c6c-9d8f-222222222222",
+    "sku": "MIR-ORO-200",
+    "name": "Orion Mirrorless 200",
+    "description": "Enthusiast mirrorless with 32MP sensor, in-body stabilization, and weather sealing.",
+    "price": 1499.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 7,
+    "brand": "Orion",
+    "category": "Mirrorless Cameras",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.72,
+    "weightUnit": "kg",
+    "dimensions": {"length": 13.5, "width": 9.0, "height": 7.0, "unit": "cm"},
+    "tags": ["camera", "mirrorless", "ibis", "32mp"],
+    "averageRating": 4.8,
+    "reviewCount": 89,
+    "gtin": "0009988776602"
+  },
+  {
+    "id": "d3c9b8e4-3c5c-4d7d-0e1f-333333333333",
+    "sku": "MIR-NEB-300",
+    "name": "Nebula Mirrorless 300",
+    "description": "Lightweight travel mirrorless with 20MP sensor and excellent autofocus.",
+    "price": 649.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 25,
+    "brand": "Nebula",
+    "category": "Mirrorless Cameras",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.39,
+    "weightUnit": "kg",
+    "dimensions": {"length": 11.5, "width": 7.0, "height": 6.5, "unit": "cm"},
+    "tags": ["camera", "mirrorless", "travel", "20mp"],
+    "averageRating": 4.4,
+    "reviewCount": 45,
+    "gtin": "0009988776603"
+  },
+  {
+    "id": "e4d0c9f5-4d6d-4e8e-1f2g-444444444444",
+    "sku": "MIR-VAL-400",
+    "name": "Valencia Mirrorless 400",
+    "description": "Pro-level mirrorless with 45MP sensor and advanced video tools.",
+    "price": 2499.0,
+    "currency": "USD",
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Valencia",
+    "category": "Mirrorless Cameras",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.95,
+    "weightUnit": "kg",
+    "dimensions": {"length": 14.0, "width": 10.0, "height": 8.0, "unit": "cm"},
+    "tags": ["camera", "mirrorless", "45mp", "pro"],
+    "averageRating": 4.9,
+    "reviewCount": 76,
+    "gtin": "0009988776604"
+  },
+  {
+    "id": "f5e1d0a6-5e7e-4f9f-2g3h-555555555555",
+    "sku": "MIR-PIX-500",
+    "name": "Pixelon Mirrorless 500",
+    "description": "Affordable entry mirrorless with intuitive controls and good low-light performance.",
+    "price": 499.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 40,
+    "brand": "Pixelon",
+    "category": "Mirrorless Cameras",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.42,
+    "weightUnit": "kg",
+    "dimensions": {"length": 11.0, "width": 6.8, "height": 6.0, "unit": "cm"},
+    "tags": ["camera", "mirrorless", "entry-level"],
+    "averageRating": 4.2,
+    "reviewCount": 28,
+    "gtin": "0009988776605"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111111",
+    "sku": "CAM-ALP-101",
+    "name": "Alpine Mirrorless 110 Lens Kit",
+    "description": "A bundled lens kit for the Alpine Mirrorless 100—ideal for portrait and travel photography.",
+    "price": 299.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 34,
+    "brand": "Alpine",
+    "category": "Accessories",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.6,
+    "weightUnit": "kg",
+    "dimensions": {"length": 10, "width": 8, "height": 8, "unit": "cm"},
+    "tags": ["lens", "camera", "accessory"],
+    "averageRating": 4.3,
+    "reviewCount": 12,
+    "gtin": "0009988776606"
+  },
+  {
+    "id": "22222222-2222-4222-8222-222222222222",
+    "sku": "CAM-ORI-201",
+    "name": "Orion 200 Pro Grip",
+    "description": "Extended grip for better handling during long shoots.",
+    "price": 79.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 58,
+    "brand": "Orion",
+    "category": "Accessories",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.25,
+    "weightUnit": "kg",
+    "dimensions": {"length": 12, "width": 6, "height": 4, "unit": "cm"},
+    "tags": ["grip", "camera", "accessory"],
+    "averageRating": 4.1,
+    "reviewCount": 7,
+    "gtin": "0009988776607"
+  },
+  {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "sku": "CAM-NEB-301",
+    "name": "Nebula 300 Quick Strap",
+    "description": "Comfortable strap designed for travel photographers.",
+    "price": 29.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 120,
+    "brand": "Nebula",
+    "category": "Accessories",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.08,
+    "weightUnit": "kg",
+    "dimensions": {"length": 20, "width": 5, "height": 2, "unit": "cm"},
+    "tags": ["strap", "camera", "travel"],
+    "averageRating": 4.0,
+    "reviewCount": 5,
+    "gtin": "0009988776608"
+  },
+  {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "sku": "CAM-VAL-401",
+    "name": "Valencia 400 Battery Pack",
+    "description": "High-capacity battery pack for extended shooting sessions.",
+    "price": 129.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 22,
+    "brand": "Valencia",
+    "category": "Accessories",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.18,
+    "weightUnit": "kg",
+    "dimensions": {"length": 9, "width": 6, "height": 2, "unit": "cm"},
+    "tags": ["battery", "camera"],
+    "averageRating": 4.5,
+    "reviewCount": 21,
+    "gtin": "0009988776609"
+  },
+  {
+    "id": "55555555-5555-4555-8555-555555555555",
+    "sku": "CAM-PIX-501",
+    "name": "Pixelon 500 Travel Bag",
+    "description": "Compact camera bag with configurable compartments.",
+    "price": 59.0,
+    "currency": "USD",
+    "inStock": true,
+    "stockQuantity": 44,
+    "brand": "Pixelon",
+    "category": "Bags",
+    "images": ["/static/img/placeholder.png"],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.65,
+    "weightUnit": "kg",
+    "dimensions": {"length": 30, "width": 18, "height": 22, "unit": "cm"},
+    "tags": ["bag", "camera", "travel"],
+    "averageRating": 4.2,
+    "reviewCount": 33,
+    "gtin": "0009988776610"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000001",
+    "sku": "MIR-ZEN-700",
+    "name": "Zenith Pro 7",
+    "description": "Professional full-frame powerhouse with 60MP sensor and 8K video capabilities.",
+    "price": 3899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 12,
+    "brand": "Zenith",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.85,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 14.2,
+      "width": 10.1,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "8k",
+      "60mp",
+      "pro"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 92,
+    "gtin": "0009988776611"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000002",
+    "sku": "MIR-APE-30X",
+    "name": "Apex Travel 30X",
+    "description": "Ultra-compact APS-C camera, 26MP, with advanced AI autofocus for vlogging.",
+    "price": 999.0,
+    "currency": "USD",
+    "salePrice": 949.0,
+    "inStock": true,
+    "stockQuantity": 35,
+    "brand": "Apex",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.41,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.1,
+      "width": 7.0,
+      "height": 5.9,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "travel",
+      "26mp",
+      "vlogging"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 112,
+    "gtin": "0009988776612"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000003",
+    "sku": "MIR-CYG-5000",
+    "name": "Cygnus Core 5000",
+    "description": "Mid-range hybrid camera with 33MP sensor, 4K 60p video, and dual card slots.",
+    "price": 1799.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 22,
+    "brand": "Cygnus",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.68,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.0,
+      "width": 8.8,
+      "height": 7.2,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "hybrid",
+      "33mp",
+      "4k"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 78,
+    "gtin": "0009988776613"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000004",
+    "sku": "MIR-KES-10",
+    "name": "Kestrel Mini 10",
+    "description": "Beginner-friendly lightweight camera with 20MP sensor and simple controls.",
+    "price": 549.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Kestrel",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.38,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 11.8,
+      "width": 6.9,
+      "height": 6.1,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "beginner",
+      "20mp"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 33,
+    "gtin": "0009988776614"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000005",
+    "sku": "MIR-NOV-9X",
+    "name": "Nova Pro 9X",
+    "description": "High-speed action camera with 24MP stacked sensor and 40fps blackout-free shooting.",
+    "price": 2999.0,
+    "currency": "USD",
+    "salePrice": 2799.0,
+    "inStock": true,
+    "stockQuantity": 8,
+    "brand": "Nova",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.79,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.8,
+      "width": 9.5,
+      "height": 7.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "action",
+      "sports",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 65,
+    "gtin": "0009988776615"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000006",
+    "sku": "CAM-ZEN-G1",
+    "name": "Zenith Pro Grip G1",
+    "description": "Vertical battery grip for the Zenith Pro 7. Doubles battery life and improves handling.",
+    "price": 349.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 30,
+    "brand": "Zenith",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.31,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 14.0,
+      "width": 8.0,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "grip",
+      "battery",
+      "accessory",
+      "pro"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 14,
+    "gtin": "0009988776616"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000007",
+    "sku": "CAM-APE-L50",
+    "name": "Apex 50mm f/1.8 Lens",
+    "description": "Compact and sharp 50mm prime lens for Apex travel cameras.",
+    "price": 229.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 68,
+    "brand": "Apex",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.18,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 6.0,
+      "width": 6.0,
+      "height": 5.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "prime",
+      "portrait",
+      "50mm"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 88,
+    "gtin": "0009988776617"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000008",
+    "sku": "BAG-CYG-S1",
+    "name": "Cygnus City Sling 8L",
+    "description": "Weather-resistant 8L sling bag for a camera body and one lens.",
+    "price": 99.0,
+    "currency": "USD",
+    "salePrice": 79.0,
+    "inStock": true,
+    "stockQuantity": 50,
+    "brand": "Cygnus",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.55,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 35.0,
+      "width": 20.0,
+      "height": 12.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "sling",
+      "travel"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 42,
+    "gtin": "0009988776618"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000009",
+    "sku": "CAM-KES-B1",
+    "name": "Kestrel BP-10 Battery",
+    "description": "Standard replacement battery for all Kestrel Mini series cameras.",
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 150,
+    "brand": "Kestrel",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.08,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 5.0,
+      "width": 3.0,
+      "height": 2.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "battery",
+      "accessory"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 67,
+    "gtin": "0009988776619"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000010",
+    "sku": "CAM-NOV-M1",
+    "name": "Nova Shotgun Mic M1",
+    "description": "Professional on-camera shotgun microphone with shock mount.",
+    "price": 149.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 40,
+    "brand": "Nova",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.12,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 5.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "audio",
+      "microphone",
+      "vlogging"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 29,
+    "gtin": "0009988776620"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000011",
+    "sku": "MIR-ALP-200X",
+    "name": "Alpine Pro 200X",
+    "description": "Rugged, weather-sealed full-frame camera with 42MP sensor and 5-axis IBIS.",
+    "price": 2299.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 15,
+    "brand": "Alpine",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.78,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.9,
+      "width": 9.8,
+      "height": 7.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "42mp",
+      "pro",
+      "ibis"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 104,
+    "gtin": "0009988776621"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000012",
+    "sku": "MIR-ORI-50",
+    "name": "Orion Entry 50",
+    "description": "Simple 24MP APS-C camera with kit lens, perfect for photography students.",
+    "price": 699.0,
+    "currency": "USD",
+    "salePrice": 649.0,
+    "inStock": true,
+    "stockQuantity": 55,
+    "brand": "Orion",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.46,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.4,
+      "width": 7.8,
+      "height": 6.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "beginner",
+      "24mp"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 59,
+    "gtin": "0009988776622"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000013",
+    "sku": "MIR-NEB-X1",
+    "name": "Nebula X1 Pro",
+    "description": "Cinema-focused mirrorless with 6K video, internal ProRes, and active cooling.",
+    "price": 3499.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 6,
+    "brand": "Nebula",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 11.0,
+      "height": 9.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "video",
+      "cinema",
+      "6k"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 31,
+    "gtin": "0009988776623"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000014",
+    "sku": "MIR-VAL-100C",
+    "name": "Valencia Classic 100C",
+    "description": "Retro-style 26MP camera with analog dials and acclaimed film simulations.",
+    "price": 1399.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 19,
+    "brand": "Valencia",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.55,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.1,
+      "width": 8.5,
+      "height": 6.9,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "retro",
+      "26mp"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 154,
+    "gtin": "0009988776624"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000015",
+    "sku": "MIR-PIX-800",
+    "name": "Pixelon 800 Hybrid",
+    "description": "Full-frame 24MP sensor with excellent low-light performance and fast autofocus.",
+    "price": 1999.0,
+    "currency": "USD",
+    "salePrice": 1799.0,
+    "inStock": true,
+    "stockQuantity": 28,
+    "brand": "Pixelon",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.71,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.3,
+      "width": 9.1,
+      "height": 7.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "full-frame",
+      "24mp"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 81,
+    "gtin": "0009988776625"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000016",
+    "sku": "BAG-ALP-B1",
+    "name": "Alpine Adventure Backpack 30L",
+    "description": "Large 30L backpack for multiple bodies, lenses, and hiking gear.",
+    "price": 279.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 24,
+    "brand": "Alpine",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.8,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 50.0,
+      "width": 32.0,
+      "height": 22.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "backpack",
+      "hiking",
+      "pro"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 39,
+    "gtin": "0009988776626"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000017",
+    "sku": "CAM-ORI-L2470",
+    "name": "Orion 24-70mm f/2.8 Pro Lens",
+    "description": "The essential professional zoom lens. Constant f/2.8 aperture, extremely sharp.",
+    "price": 1899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 11,
+    "brand": "Orion",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.82,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.5,
+      "width": 8.8,
+      "height": 8.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "zoom",
+      "pro",
+      "f2.8"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 72,
+    "gtin": "0009988776627"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000018",
+    "sku": "CAM-NEB-S1",
+    "name": "Nebula Quick-Strap V2",
+    "description": "Upgraded camera strap with quick-adjust buckle and anchor links.",
+    "price": 69.0,
+    "currency": "USD",
+    "salePrice": 59.0,
+    "inStock": true,
+    "stockQuantity": 210,
+    "brand": "Nebula",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.11,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 40.0,
+      "width": 4.0,
+      "height": 1.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "strap",
+      "accessory",
+      "travel"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 130,
+    "gtin": "0009988776628"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000019",
+    "sku": "CAM-VAL-C1",
+    "name": "Valencia Leather Case",
+    "description": "Premium leather half-case for the Valencia Classic 100C.",
+    "price": 89.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 38,
+    "brand": "Valencia",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.15,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.5,
+      "width": 9.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "case",
+      "leather",
+      "accessory",
+      "retro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 41,
+    "gtin": "0009988776629"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000020",
+    "sku": "BAG-PIX-T1",
+    "name": "Pixelon Traveler Bag",
+    "description": "Mid-sized shoulder bag with customizable dividers and a tablet sleeve.",
+    "price": 89.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Pixelon",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.75,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 22.0,
+      "height": 18.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "shoulder-bag",
+      "travel"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 66,
+    "gtin": "0009988776630"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000021",
+    "sku": "MIR-ZEN-30",
+    "name": "Zenith Hybrid 30",
+    "description": "Vlogger-focused 24MP camera with flip screen and advanced face-tracking AF.",
+    "price": 1199.0,
+    "currency": "USD",
+    "salePrice": 1099.0,
+    "inStock": true,
+    "stockQuantity": 42,
+    "brand": "Zenith",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.52,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.8,
+      "width": 7.5,
+      "height": 6.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "vlogging",
+      "24mp"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 140,
+    "gtin": "0009988776631"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000022",
+    "sku": "MIR-APE-900R",
+    "name": "Apex Pro 900R",
+    "description": "High-resolution 50MP full-frame sensor, built for landscape and studio work.",
+    "price": 3199.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 9,
+    "brand": "Apex",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.81,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.6,
+      "width": 9.9,
+      "height": 7.9,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "50mp",
+      "pro",
+      "landscape"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 58,
+    "gtin": "0009988776632"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000023",
+    "sku": "MIR-CYG-10",
+    "name": "Cygnus Go 10",
+    "description": "Ultra-light 20MP travel camera with interchangeable pancake lens.",
+    "price": 799.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 31,
+    "brand": "Cygnus",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.36,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 11.5,
+      "width": 6.8,
+      "height": 5.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "travel",
+      "20mp",
+      "compact"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 77,
+    "gtin": "0009988776633"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000024",
+    "sku": "CAM-KES-L85",
+    "name": "Kestrel 85mm f/1.4 Pro Lens",
+    "description": "Professional portrait lens with beautiful bokeh and fast, silent AF.",
+    "price": 1199.0,
+    "currency": "USD",
+    "salePrice": 1099.0,
+    "inStock": true,
+    "stockQuantity": 16,
+    "brand": "Kestrel",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.65,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.5,
+      "width": 8.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "prime",
+      "portrait",
+      "85mm",
+      "pro"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 46,
+    "gtin": "0009988776634"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000025",
+    "sku": "CAM-NOV-BP2",
+    "name": "Nova Pro Extended Battery",
+    "description": "High-capacity battery for Nova Pro 9X. 30% more life than standard.",
+    "price": 99.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 60,
+    "brand": "Nova",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 6.0,
+      "width": 4.0,
+      "height": 2.2,
+      "unit": "cm"
+    },
+    "tags": [
+      "battery",
+      "accessory"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 23,
+    "gtin": "0009988776635"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000026",
+    "sku": "MIR-ALP-50C",
+    "name": "Alpine Classic 50C",
+    "description": "Retro-styled APS-C camera with 24MP sensor and tactile exposure dials.",
+    "price": 1099.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 23,
+    "brand": "Alpine",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.51,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.0,
+      "width": 8.2,
+      "height": 6.7,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "retro",
+      "24mp"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 99,
+    "gtin": "0009988776636"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000027",
+    "sku": "MIR-ORI-XF1",
+    "name": "Orion XF-1 Cinema",
+    "description": "Full-frame cinema camera with PL mount option, 6K RAW, and timecode sync.",
+    "price": 4500.0,
+    "currency": "USD",
+    "salePrice": 4299.0,
+    "inStock": true,
+    "stockQuantity": 5,
+    "brand": "Orion",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 16.0,
+      "width": 12.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "cinema",
+      "6k",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 19,
+    "gtin": "0009988776637"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000028",
+    "sku": "MIR-NEB-400",
+    "name": "Nebula Hybrid 400",
+    "description": "30MP full-frame sensor with 4K 120p slow motion and 10-bit video.",
+    "price": 2199.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Nebula",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.73,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.5,
+      "width": 9.2,
+      "height": 7.6,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "hybrid",
+      "30mp",
+      "4k"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 63,
+    "gtin": "0009988776638"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000029",
+    "sku": "MIR-VAL-V1",
+    "name": "Valencia V1 Vlogger",
+    "description": "Compact vlogging camera with flip screen, product showcase mode, and built-in mic.",
+    "price": 749.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 80,
+    "brand": "Valencia",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.0,
+      "width": 7.1,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "vlogging",
+      "compact"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 122,
+    "gtin": "0009988776639"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000030",
+    "sku": "BAG-APE-B1",
+    "name": "Apex Adventure Holster",
+    "description": "Small holster-style bag for a camera with attached zoom lens. Quick access.",
+    "price": 59.0,
+    "currency": "USD",
+    "salePrice": 49.0,
+    "inStock": true,
+    "stockQuantity": 75,
+    "brand": "Apex",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.35,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 15.0,
+      "height": 14.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "holster",
+      "travel"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 37,
+    "gtin": "0009988776640"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000031",
+    "sku": "CAM-PIX-L35",
+    "name": "Pixelon 35mm f/1.4 Art",
+    "description": "High-end f/1.4 prime lens for street and environmental portraits.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 20,
+    "brand": "Pixelon",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.58,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 9.5,
+      "width": 7.5,
+      "height": 7.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "prime",
+      "35mm",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 55,
+    "gtin": "0009988776641"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000032",
+    "sku": "CAM-ZEN-F1",
+    "name": "Zenith Flash Pro F1",
+    "description": "Powerful on-camera flash with TTL and high-speed sync.",
+    "price": 279.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 33,
+    "brand": "Zenith",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.42,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 19.0,
+      "width": 7.5,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "flash",
+      "strobe",
+      "accessory"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 24,
+    "gtin": "0009988776642"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000033",
+    "sku": "MIR-KES-50R",
+    "name": "Kestrel 50R",
+    "description": "High-resolution 50MP APS-C sensor, designed for ultimate detail.",
+    "price": 1899.0,
+    "currency": "USD",
+    "salePrice": 1749.0,
+    "inStock": true,
+    "stockQuantity": 11,
+    "brand": "Kestrel",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.66,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.1,
+      "width": 8.9,
+      "height": 7.3,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "50mp",
+      "pro"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 40,
+    "gtin": "0009988776643"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000034",
+    "sku": "MIR-NOV-100S",
+    "name": "Nova Studio 100S",
+    "description": "Medium format mirrorless with 100MP sensor. Ultimate studio quality.",
+    "price": 5999.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 4,
+    "brand": "Nova",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.5,
+      "width": 11.5,
+      "height": 9.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "medium-format",
+      "100mp",
+      "pro"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 18,
+    "gtin": "0009988776644"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000035",
+    "sku": "CAM-ALP-L1635",
+    "name": "Alpine 16-35mm f/4 Lens",
+    "description": "Wide-angle zoom lens for landscape and architecture. Constant f/4 aperture.",
+    "price": 1099.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 26,
+    "brand": "Alpine",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.52,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.0,
+      "width": 8.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "zoom",
+      "wide-angle",
+      "landscape"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 35,
+    "gtin": "0009988776645"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000036",
+    "sku": "MIR-ZEN-5",
+    "name": "Zenith Entry 5",
+    "description": "The most affordable way to get into the Zenith system. 20MP sensor.",
+    "price": 449.0,
+    "currency": "USD",
+    "salePrice": 429.0,
+    "inStock": true,
+    "stockQuantity": 60,
+    "brand": "Zenith",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.43,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.0,
+      "width": 7.3,
+      "height": 6.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "entry-level",
+      "20mp"
+    ],
+    "averageRating": 4.2,
+    "reviewCount": 48,
+    "gtin": "0009988776646"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000037",
+    "sku": "CAM-CYG-T1",
+    "name": "Cygnus Mini Tripod",
+    "description": "Tabletop tripod and grip, perfect for vlogging with Cygnus Go 10.",
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 130,
+    "brand": "Cygnus",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.22,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 18.0,
+      "width": 5.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "tripod",
+      "vlogging",
+      "accessory"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 91,
+    "gtin": "0009988776647"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000038",
+    "sku": "BAG-VAL-L1",
+    "name": "Valencia Leather Pouch",
+    "description": "Small, stylish leather pouch for a single camera body or lens.",
+    "price": 69.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 45,
+    "brand": "Valencia",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 10.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "pouch",
+      "leather",
+      "retro"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 19,
+    "gtin": "0009988776648"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000039",
+    "sku": "MIR-ALP-300",
+    "name": "Alpine Hybrid 300",
+    "description": "Fast hybrid 33MP camera with 4K 60p and real-time subject tracking.",
+    "price": 2499.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 17,
+    "brand": "Alpine",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.72,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.4,
+      "width": 9.3,
+      "height": 7.7,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "hybrid",
+      "33mp",
+      "ibis"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 102,
+    "gtin": "0009988776649"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000040",
+    "sku": "MIR-ORI-70X",
+    "name": "Orion 70X Action",
+    "description": "Weather-sealed 26MP APS-C camera, 30fps bursts, for wildlife and sports.",
+    "price": 1699.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 21,
+    "brand": "Orion",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.69,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.0,
+      "width": 8.9,
+      "height": 7.1,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "action",
+      "26mp",
+      "ibis"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 53,
+    "gtin": "0009988776650"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000041",
+    "sku": "MIR-NEB-20C",
+    "name": "Nebula Compact 20C",
+    "description": "Pocketable 20MP camera with fixed 28mm f/2.8 lens.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": 849.0,
+    "inStock": true,
+    "stockQuantity": 14,
+    "brand": "Nebula",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.34,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 11.2,
+      "width": 6.5,
+      "height": 5.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "compact",
+      "street"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 68,
+    "gtin": "0009988776651"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000042",
+    "sku": "CAM-VAL-L70200",
+    "name": "Valencia 70-200mm f/2.8",
+    "description": "Flagship telephoto zoom lens. Essential for pros.",
+    "price": 2599.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 7,
+    "brand": "Valencia",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 20.0,
+      "width": 9.0,
+      "height": 9.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "zoom",
+      "telephoto",
+      "pro"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 43,
+    "gtin": "0009988776652"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000043",
+    "sku": "CAM-PIX-C1",
+    "name": "Pixelon Dual Charger",
+    "description": "Charge two Pixelon batteries simultaneously. USB-C powered.",
+    "price": 59.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 88,
+    "brand": "Pixelon",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.09,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.0,
+      "width": 6.0,
+      "height": 3.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "battery",
+      "charger",
+      "accessory"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 71,
+    "gtin": "0009988776653"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000044",
+    "sku": "BAG-ZEN-P1",
+    "name": "Zenith Pro Roller 2",
+    "description": "Hard-shell roller case for air travel. Fits 2 bodies, 5-7 lenses, and a 16\" laptop.",
+    "price": 399.0,
+    "currency": "USD",
+    "salePrice": 379.0,
+    "inStock": true,
+    "stockQuantity": 13,
+    "brand": "Zenith",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 4.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 55.0,
+      "width": 35.0,
+      "height": 23.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "roller",
+      "pro",
+      "travel"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 30,
+    "gtin": "0009988776654"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000045",
+    "sku": "CAM-APE-A1",
+    "name": "Apex Mount Adapter (A-mount)",
+    "description": "Use legacy A-mount lenses on new Apex mirrorless bodies.",
+    "price": 129.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 27,
+    "brand": "Apex",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.16,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 8.0,
+      "width": 8.0,
+      "height": 4.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "adapter",
+      "lens",
+      "accessory"
+    ],
+    "averageRating": 4.2,
+    "reviewCount": 15,
+    "gtin": "0009988776655"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000046",
+    "sku": "MIR-CYG-800R",
+    "name": "Cygnus R 800",
+    "description": "61MP high-resolution camera with pixel-shift mode for 240MP photos.",
+    "price": 3999.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 7,
+    "brand": "Cygnus",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.83,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 14.0,
+      "width": 10.0,
+      "height": 8.1,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "61mp",
+      "pro",
+      "landscape"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 51,
+    "gtin": "0009988776656"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000047",
+    "sku": "MIR-KES-V2",
+    "name": "Kestrel V2 Hybrid",
+    "description": "Balanced 24MP full-frame camera for enthusiasts and hybrid shooters.",
+    "price": 1499.0,
+    "currency": "USD",
+    "salePrice": 1399.0,
+    "inStock": true,
+    "stockQuantity": 36,
+    "brand": "Kestrel",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.67,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.2,
+      "width": 9.0,
+      "height": 7.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "24mp",
+      "hybrid",
+      "ibis"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 89,
+    "gtin": "0009988776657"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000048",
+    "sku": "CAM-NOV-L100400",
+    "name": "Nova 100-400mm f/4.5-5.6",
+    "description": "Super-telephoto zoom lens, perfect for wildlife and sports.",
+    "price": 2199.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 10,
+    "brand": "Nova",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.6,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 22.0,
+      "width": 9.5,
+      "height": 9.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "zoom",
+      "telephoto",
+      "wildlife"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 38,
+    "gtin": "0009988776658"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000049",
+    "sku": "CAM-ALP-T1",
+    "name": "Alpine Travel Tripod (Carbon)",
+    "description": "Ultra-lightweight carbon fiber tripod. Folds down to 15 inches.",
+    "price": 399.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 29,
+    "brand": "Alpine",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 38.0,
+      "width": 8.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "tripod",
+      "carbon-fiber",
+      "travel"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 61,
+    "gtin": "0009988776659"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000050",
+    "sku": "MIR-PIX-300",
+    "name": "Pixelon 300 Vlogger Kit",
+    "description": "Entry-level kit with 20MP camera, 16-50mm lens, and vlogging grip.",
+    "price": 599.0,
+    "currency": "USD",
+    "salePrice": 549.0,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Pixelon",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.44,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 11.9,
+      "width": 7.0,
+      "height": 6.2,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "vlogging",
+      "beginner",
+      "kit"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 82,
+    "gtin": "0009988776660"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000051",
+    "sku": "MIR-VAL-50X",
+    "name": "Valencia 50X Compact",
+    "description": "Full-frame 24MP sensor in a compact, rangefinder-style body. Perfect for travel.",
+    "price": 1899.0,
+    "currency": "USD",
+    "salePrice": 1749.0,
+    "inStock": true,
+    "stockQuantity": 28,
+    "brand": "Valencia",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.53,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.8,
+      "width": 7.8,
+      "height": 6.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "full-frame",
+      "travel",
+      "compact"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 95,
+    "gtin": "0009988776661"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000052",
+    "sku": "CAM-NEB-L20",
+    "name": "Nebula 20mm f/2.8 Pancake",
+    "description": "Ultra-slim pancake lens. Ideal for discrete street photography.",
+    "price": 279.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 85,
+    "brand": "Nebula",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.12,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 6.2,
+      "width": 6.2,
+      "height": 2.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "pancake",
+      "street",
+      "wide-angle"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 104,
+    "gtin": "0009988776662"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000053",
+    "sku": "MIR-ZEN-900",
+    "name": "Zenith Pro 900",
+    "description": "Flagship 45MP stacked sensor, 30fps bursts, 8K 60p video. Built-in grip.",
+    "price": 5499.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 6,
+    "brand": "Zenith",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.34,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 14.8,
+      "height": 9.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "pro",
+      "8k",
+      "45mp",
+      "sports"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 110,
+    "gtin": "0009988776663"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000054",
+    "sku": "MIR-APE-10",
+    "name": "Apex Starter 10",
+    "description": "All-in-one beginner kit with 24MP APS-C camera and 18-55mm lens.",
+    "price": 599.0,
+    "currency": "USD",
+    "salePrice": 579.0,
+    "inStock": true,
+    "stockQuantity": 110,
+    "brand": "Apex",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.48,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.3,
+      "width": 7.9,
+      "height": 6.9,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "beginner",
+      "kit",
+      "24mp"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 74,
+    "gtin": "0009988776664"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000055",
+    "sku": "BAG-CYG-T15",
+    "name": "Cygnus Transit Backpack 15L",
+    "description": "Sleek, minimalist backpack for a mirrorless kit and 13\" laptop.",
+    "price": 149.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 40,
+    "brand": "Cygnus",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 44.0,
+      "width": 28.0,
+      "height": 15.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "backpack",
+      "travel",
+      "laptop"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 58,
+    "gtin": "0009988776665"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000056",
+    "sku": "MIR-KES-800",
+    "name": "Kestrel Pro 800",
+    "description": "45MP full-frame workhorse, 6K video, dual slots, and advanced IBIS.",
+    "price": 2899.0,
+    "currency": "USD",
+    "salePrice": 2799.0,
+    "inStock": true,
+    "stockQuantity": 13,
+    "brand": "Kestrel",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.81,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.9,
+      "width": 9.8,
+      "height": 7.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "pro",
+      "45mp",
+      "6k",
+      "ibis"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 77,
+    "gtin": "0009988776666"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000057",
+    "sku": "CAM-NOV-L50M",
+    "name": "Nova 50mm f/2.5 Macro",
+    "description": "Compact 1:1 macro lens. Excellent sharpness and utility.",
+    "price": 499.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 32,
+    "brand": "Nova",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.28,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 8.5,
+      "width": 6.8,
+      "height": 6.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "macro",
+      "50mm",
+      "prime"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 63,
+    "gtin": "0009988776667"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000058",
+    "sku": "MIR-ALP-X1",
+    "name": "Alpine X1 Vlogger",
+    "description": "APS-C vlogging camera with articulating screen and 4K 30p video.",
+    "price": 699.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Alpine",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.43,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.5,
+      "width": 7.4,
+      "height": 6.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "vlogging",
+      "4k"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 88,
+    "gtin": "0009988776668"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000059",
+    "sku": "CAM-ORI-BP5",
+    "name": "Orion BP-5 Pro Battery",
+    "description": "High-capacity battery for Orion 200 and XF-1 series cameras.",
+    "price": 89.0,
+    "currency": "USD",
+    "salePrice": 79.0,
+    "inStock": true,
+    "stockQuantity": 140,
+    "brand": "Orion",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.11,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 6.0,
+      "width": 4.0,
+      "height": 2.3,
+      "unit": "cm"
+    },
+    "tags": [
+      "battery",
+      "accessory"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 51,
+    "gtin": "0009988776669"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000060",
+    "sku": "MIR-PIX-10",
+    "name": "Pixelon Basic 10",
+    "description": "Ultra-affordable 20MP camera. Simple point-and-shoot style mirrorless.",
+    "price": 399.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 75,
+    "brand": "Pixelon",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.39,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 11.7,
+      "width": 6.9,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "entry-level",
+      "20mp"
+    ],
+    "averageRating": 4.1,
+    "reviewCount": 22,
+    "gtin": "0009988776670"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000061",
+    "sku": "MIR-VAL-900R",
+    "name": "Valencia 900R",
+    "description": "Top-tier 61MP full-frame, 8-stop IBIS, 8K 30p video. For pros.",
+    "price": 4299.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 9,
+    "brand": "Valencia",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.84,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 14.1,
+      "width": 10.2,
+      "height": 8.1,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "pro",
+      "61mp",
+      "8k",
+      "ibis"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 68,
+    "gtin": "0009988776671"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000062",
+    "sku": "CAM-NEB-VGM1",
+    "name": "Nebula Vlogging Grip",
+    "description": "Mini tripod and grip with wireless controls for Nebula cameras.",
+    "price": 129.0,
+    "currency": "USD",
+    "salePrice": 119.0,
+    "inStock": true,
+    "stockQuantity": 52,
+    "brand": "Nebula",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.21,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 17.0,
+      "width": 4.5,
+      "height": 4.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "grip",
+      "vlogging",
+      "tripod",
+      "accessory"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 73,
+    "gtin": "0009988776672"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000063",
+    "sku": "BAG-ZEN-S5",
+    "name": "Zenith Pro Sling 5L",
+    "description": "Compact, rugged 5L sling for a pro body and one lens. Quick access.",
+    "price": 119.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 60,
+    "brand": "Zenith",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.6,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 31.0,
+      "width": 19.0,
+      "height": 11.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "sling",
+      "pro"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 44,
+    "gtin": "0009988776673"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000064",
+    "sku": "MIR-APE-500",
+    "name": "Apex Hybrid 500",
+    "description": "33MP APS-C sensor, 4K 120p video, and AI-powered autofocus.",
+    "price": 1599.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 29,
+    "brand": "Apex",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.58,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.9,
+      "width": 8.5,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "hybrid",
+      "33mp",
+      "4k"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 81,
+    "gtin": "0009988776674"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000065",
+    "sku": "CAM-CYG-L150600",
+    "name": "Cygnus 150-600mm f/5-6.3",
+    "description": "Affordable super-telephoto zoom for wildlife enthusiasts.",
+    "price": 1099.0,
+    "currency": "USD",
+    "salePrice": 999.0,
+    "inStock": true,
+    "stockQuantity": 16,
+    "brand": "Cygnus",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.9,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 26.0,
+      "width": 10.5,
+      "height": 10.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "zoom",
+      "telephoto",
+      "wildlife"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 90,
+    "gtin": "0009988776675"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000066",
+    "sku": "MIR-KES-100V",
+    "name": "Kestrel 100V Retro",
+    "description": "Fixed-lens (35mm f/2) camera with 40MP APS-C sensor and retro dials.",
+    "price": 1599.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Kestrel",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.51,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.8,
+      "width": 7.5,
+      "height": 5.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "retro",
+      "40mp",
+      "compact"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 180,
+    "gtin": "0009988776676"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000067",
+    "sku": "CAM-NOV-S1",
+    "name": "Nova Pro Carbon Strap",
+    "description": "Lightweight, peak-design style quick-release strap.",
+    "price": 79.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 160,
+    "brand": "Nova",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 45.0,
+      "width": 3.8,
+      "height": 1.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "strap",
+      "accessory",
+      "pro"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 53,
+    "gtin": "0009988776677"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000068",
+    "sku": "MIR-ALP-700R",
+    "name": "Alpine 700R Studio",
+    "description": "High-resolution 50MP sensor, 5-axis IBIS, high-detail EVF.",
+    "price": 3299.0,
+    "currency": "USD",
+    "salePrice": 3099.0,
+    "inStock": true,
+    "stockQuantity": 11,
+    "brand": "Alpine",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.79,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.7,
+      "width": 9.9,
+      "height": 7.9,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "50mp",
+      "pro",
+      "studio"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 62,
+    "gtin": "0009988776678"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000069",
+    "sku": "BAG-ORI-W1",
+    "name": "Orion Field Wallet",
+    "description": "Weather-sealed wallet for 6 SD cards and 2 CFexpress cards.",
+    "price": 34.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 250,
+    "brand": "Orion",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.08,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.0,
+      "width": 8.0,
+      "height": 2.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "accessory",
+      "storage"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 115,
+    "gtin": "0009988776679"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000070",
+    "sku": "MIR-PIX-50S",
+    "name": "Pixelon 50S Sport",
+    "description": "Entry-level action camera with 24MP APS-C sensor and 15fps burst.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 33,
+    "brand": "Pixelon",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.52,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.7,
+      "width": 8.2,
+      "height": 6.8,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "sports",
+      "24mp"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 49,
+    "gtin": "0009988776680"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000071",
+    "sku": "CAM-VAL-L14",
+    "name": "Valencia 14mm f/1.8 Pro",
+    "description": "Ultra-wide prime lens for astrophotography and dramatic landscapes.",
+    "price": 1499.0,
+    "currency": "USD",
+    "salePrice": 1399.0,
+    "inStock": true,
+    "stockQuantity": 14,
+    "brand": "Valencia",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.61,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.2,
+      "width": 8.5,
+      "height": 8.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "prime",
+      "wide-angle",
+      "astro",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 39,
+    "gtin": "0009988776681"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000072",
+    "sku": "MIR-NEB-X100",
+    "name": "Nebula X100 Flagship",
+    "description": "50MP Stacked Sensor, 40fps, 6K RAW video. The ultimate hybrid.",
+    "price": 3999.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 10,
+    "brand": "Nebula",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.79,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.8,
+      "width": 9.9,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "pro",
+      "50mp",
+      "6k",
+      "hybrid"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 85,
+    "gtin": "0009988776682"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000073",
+    "sku": "CAM-ZEN-B4",
+    "name": "Zenith BP-Z4 Battery",
+    "description": "Standard capacity battery for Zenith Hybrid 30 and Entry 5.",
+    "price": 59.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 180,
+    "brand": "Zenith",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.09,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 5.5,
+      "width": 3.8,
+      "height": 2.1,
+      "unit": "cm"
+    },
+    "tags": [
+      "battery",
+      "accessory"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 66,
+    "gtin": "0009988776683"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000074",
+    "sku": "BAG-APE-M1",
+    "name": "Apex Metro Pouch",
+    "description": "Small waist pouch for a compact camera, spare battery, and phone.",
+    "price": 45.0,
+    "currency": "USD",
+    "salePrice": 39.0,
+    "inStock": true,
+    "stockQuantity": 90,
+    "brand": "Apex",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.25,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 15.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "pouch",
+      "travel",
+      "compact"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 31,
+    "gtin": "0009988776684"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000075",
+    "sku": "MIR-CYG-40",
+    "name": "Cygnus 40 Classic",
+    "description": "40MP APS-C sensor in a retro body with 3-way tilting screen.",
+    "price": 1799.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 19,
+    "brand": "Cygnus",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.61,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.0,
+      "width": 8.6,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "40mp",
+      "retro",
+      "ibis"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 109,
+    "gtin": "0009988776685"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000076",
+    "sku": "CAM-KES-M1",
+    "name": "Kestrel Pro Mic M1",
+    "description": "Compact vlogging microphone with high-quality cardioid pickup.",
+    "price": 89.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 70,
+    "brand": "Kestrel",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.09,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 8.0,
+      "width": 2.5,
+      "height": 2.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "audio",
+      "microphone",
+      "vlogging"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 54,
+    "gtin": "0009988776686"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000077",
+    "sku": "MIR-NOV-5S",
+    "name": "Nova 5S Cine",
+    "description": "12MP full-frame sensor specialized for low-light 4K video. Dual native ISO.",
+    "price": 2299.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 15,
+    "brand": "Nova",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.68,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.0,
+      "width": 8.8,
+      "height": 7.3,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "video",
+      "low-light",
+      "4k"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 70,
+    "gtin": "0009988776687"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000078",
+    "sku": "CAM-ALP-L50",
+    "name": "Alpine 50mm f/1.2 Pro",
+    "description": "Flagship f/1.2 50mm prime. Unmatched low-light and bokeh.",
+    "price": 2099.0,
+    "currency": "USD",
+    "salePrice": 1999.0,
+    "inStock": true,
+    "stockQuantity": 8,
+    "brand": "Alpine",
+    "category": "Accessories",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.0,
+      "width": 9.2,
+      "height": 9.2,
+      "unit": "cm"
+    },
+    "tags": [
+      "lens",
+      "prime",
+      "50mm",
+      "pro",
+      "f1.2"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 50,
+    "gtin": "0009988776688"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000079",
+    "sku": "BAG-ORI-E1",
+    "name": "Orion Expedition 45L",
+    "description": "Massive 45L camera backpack with pro harness and all-weather cover.",
+    "price": 349.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 14,
+    "brand": "Orion",
+    "category": "Bags",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 2.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 58.0,
+      "width": 34.0,
+      "height": 25.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "bag",
+      "backpack",
+      "hiking",
+      "pro"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 29,
+    "gtin": "0009988776689"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000080",
+    "sku": "MIR-PIX-700R",
+    "name": "Pixelon 700R",
+    "description": "Full-frame 42MP sensor at a budget-friendly price point.",
+    "price": 1599.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 26,
+    "brand": "Pixelon",
+    "category": "Mirrorless Cameras",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.7,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 13.3,
+      "width": 9.0,
+      "height": 7.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "camera",
+      "mirrorless",
+      "42mp",
+      "full-frame"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 92,
+    "gtin": "0009988776690"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000081",
+    "sku": "LGT-SOL-P100",
+    "name": "Solara Pro Panel 100",
+    "description": "Powerful 1x1 bi-color LED panel. 97+ CRI for perfect color accuracy. Studio and battery operable.",
+    "price": 699.0,
+    "currency": "USD",
+    "salePrice": 649.0,
+    "inStock": true,
+    "stockQuantity": 22,
+    "brand": "Solara",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 2.8,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 30.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "bi-color",
+      "panel",
+      "studio",
+      "cri"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 88,
+    "gtin": "0009988776691"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000082",
+    "sku": "LGT-PHO-M30",
+    "name": "Photon Mini 30",
+    "description": "Compact on-camera RGB LED light. Full HSI control and built-in battery. Perfect for vlogging.",
+    "price": 129.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 150,
+    "brand": "Photon",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.22,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.0,
+      "width": 7.0,
+      "height": 2.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "rgb",
+      "vlogging",
+      "compact"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 134,
+    "gtin": "0009988776692"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000083",
+    "sku": "LGT-LUM-S300",
+    "name": "LumaTech Spot 300D",
+    "description": "300W daylight COB LED spotlight. Bowens mount for modifiers. 55,000 lux @ 1m.",
+    "price": 749.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 18,
+    "brand": "LumaTech",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 3.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 35.0,
+      "width": 20.0,
+      "height": 18.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "spotlight",
+      "daylight",
+      "studio"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 65,
+    "gtin": "0009988776693"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000084",
+    "sku": "LGT-NOV-T4",
+    "name": "NovaBeam Tube 4X",
+    "description": "4-foot RGBWW LED tube light. Pixel-mappable with app control. Built-in battery.",
+    "price": 349.0,
+    "currency": "USD",
+    "salePrice": 329.0,
+    "inStock": true,
+    "stockQuantity": 40,
+    "brand": "NovaBeam",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 120.0,
+      "width": 4.0,
+      "height": 4.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "rgb",
+      "tube-light",
+      "creative"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 92,
+    "gtin": "0009988776694"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000085",
+    "sku": "LGT-RAY-F100",
+    "name": "Raycore Flex 100",
+    "description": "1x1 flexible bi-color LED mat. Lightweight and rollable for tight spaces.",
+    "price": 399.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Raycore",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.6,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 30.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "bi-color",
+      "flex-light",
+      "travel"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 41,
+    "gtin": "0009988776695"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000086",
+    "sku": "LGT-CIN-650D",
+    "name": "Cinesun 650D Fresnel",
+    "description": "650W Daylight LED Fresnel light. DMX control and motorized zoom. Heavy-duty studio use.",
+    "price": 2899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 5,
+    "brand": "Cinesun",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 12.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 55.0,
+      "width": 40.0,
+      "height": 38.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "fresnel",
+      "studio",
+      "pro"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 12,
+    "gtin": "0009988776696"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000087",
+    "sku": "LGT-VEX-P50",
+    "name": "Vexil Pocket 50C",
+    "description": "Credit card-sized RGBWW light with 5000mAh battery and special effects.",
+    "price": 89.0,
+    "currency": "USD",
+    "salePrice": 75.0,
+    "inStock": true,
+    "stockQuantity": 210,
+    "brand": "Vexil",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.18,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 11.0,
+      "width": 6.5,
+      "height": 2.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "rgb",
+      "compact",
+      "vlogging"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 178,
+    "gtin": "0009988776697"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000088",
+    "sku": "LGT-KIL-1000B",
+    "name": "KiloLux 1000B Bi-Color",
+    "description": "1000W Bi-Color COB spotlight. Insane output with 98+ CRI. App and DMX control.",
+    "price": 1899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 8,
+    "brand": "KiloLux",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 7.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 45.0,
+      "width": 25.0,
+      "height": 22.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "spotlight",
+      "bi-color",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 33,
+    "gtin": "0009988776698"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000089",
+    "sku": "LGT-SOL-P60C",
+    "name": "Solara Panel 60C RGB",
+    "description": "60W 1x1 RGBWW LED panel. Soft light with full HSI control and Lee gel library.",
+    "price": 449.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 35,
+    "brand": "Solara",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.6,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 30.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "rgb",
+      "panel",
+      "studio"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 71,
+    "gtin": "0009988776699"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000090",
+    "sku": "LGT-PHO-R1",
+    "name": "Photon Ringlight Pro",
+    "description": "18-inch bi-color ring light with 96+ CRI, phone mount, and carry case.",
+    "price": 159.0,
+    "currency": "USD",
+    "salePrice": 139.0,
+    "inStock": true,
+    "stockQuantity": 90,
+    "brand": "Photon",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 45.0,
+      "width": 45.0,
+      "height": 4.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "ring-light",
+      "vlogging",
+      "bi-color"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 195,
+    "gtin": "0009988776700"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000091",
+    "sku": "LGT-LUM-S60B",
+    "name": "LumaTech Spot 60B",
+    "description": "60W bi-color COB LED. Ultra-compact with mini-Bowens mount. NP-F battery option.",
+    "price": 199.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 65,
+    "brand": "LumaTech",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.7,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 10.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "spotlight",
+      "bi-color",
+      "compact"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 112,
+    "gtin": "0009988776701"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000092",
+    "sku": "LGT-NOV-T2K",
+    "name": "NovaBeam Tube 2X Kit",
+    "description": "Kit of two 2-foot RGBWW LED tubes with carry case and mounting hardware.",
+    "price": 449.0,
+    "currency": "USD",
+    "salePrice": 399.0,
+    "inStock": true,
+    "stockQuantity": 30,
+    "brand": "NovaBeam",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 2.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 65.0,
+      "width": 10.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "rgb",
+      "tube-light",
+      "kit"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 58,
+    "gtin": "0009988776702"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000093",
+    "sku": "LGT-RAY-F200C",
+    "name": "Raycore Flex 200C RGB",
+    "description": "200W 2x1 flexible RGBWW LED mat. Weather resistant and app controlled.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 12,
+    "brand": "Raycore",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 60.0,
+      "width": 30.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "rgb",
+      "flex-light",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 31,
+    "gtin": "0009988776703"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000094",
+    "sku": "LGT-CIN-150B",
+    "name": "Cinesun 150B Bi-Color",
+    "description": "150W Bi-Color COB with quiet fan mode and solid metal construction.",
+    "price": 349.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 25,
+    "brand": "Cinesun",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 2.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 18.0,
+      "height": 16.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "spotlight",
+      "bi-color",
+      "studio"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 53,
+    "gtin": "0009988776704"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000095",
+    "sku": "LGT-VEX-P10K",
+    "name": "Vexil Vlogger Kit",
+    "description": "On-camera bi-color light with mini tripod, phone clip, and shotgun mic.",
+    "price": 119.0,
+    "currency": "USD",
+    "salePrice": 99.0,
+    "inStock": true,
+    "stockQuantity": 80,
+    "brand": "Vexil",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 20.0,
+      "width": 15.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "vlogging",
+      "kit",
+      "beginner"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 110,
+    "gtin": "0009988776705"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000096",
+    "sku": "LGT-KIL-60D",
+    "name": "KiloLux 60D Travel",
+    "description": "Palm-sized 60W daylight COB light. Runs on USB-C PD power or NP-F.",
+    "price": 169.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "KiloLux",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.55,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 12.0,
+      "width": 9.0,
+      "height": 9.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "spotlight",
+      "daylight",
+      "travel"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 99,
+    "gtin": "0009988776706"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000097",
+    "sku": "LGT-SOL-S500",
+    "name": "Solara Spot 500C RGBW",
+    "description": "500W full-color RGBWW COB spotlight. 98+ CRI, high output, full app control.",
+    "price": 1499.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 10,
+    "brand": "Solara",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 5.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 40.0,
+      "width": 22.0,
+      "height": 20.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "spotlight",
+      "rgb",
+      "pro",
+      "studio"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 42,
+    "gtin": "0009988776707"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000098",
+    "sku": "LGT-PHO-P200",
+    "name": "Photon Panel 200B",
+    "description": "200W 2x1 Bi-Color LED panel. Ultra-bright, soft output. V-Mount plate included.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": 849.0,
+    "inStock": true,
+    "stockQuantity": 17,
+    "brand": "Photon",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 3.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 60.0,
+      "width": 30.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "bi-color",
+      "panel",
+      "studio"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 39,
+    "gtin": "0009988776708"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000099",
+    "sku": "LGT-LUM-T1",
+    "name": "LumaTech Tube Mini",
+    "description": "1-foot compact RGB tube light. Magnetic mounting and built-in battery.",
+    "price": 99.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 110,
+    "brand": "LumaTech",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 3.5,
+      "height": 3.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "rgb",
+      "tube-light",
+      "compact"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 81,
+    "gtin": "0009988776709"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000100",
+    "sku": "LGT-NOV-R10",
+    "name": "NovaBeam Ring 10\"",
+    "description": "10-inch USB-powered bi-color ring light with desktop stand. For streaming.",
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": 39.0,
+    "inStock": true,
+    "stockQuantity": 200,
+    "brand": "NovaBeam",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 25.0,
+      "height": 3.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "ring-light",
+      "streaming",
+      "beginner"
+    ],
+    "averageRating": 4.2,
+    "reviewCount": 165,
+    "gtin": "0009988776710"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000101",
+    "sku": "LGT-RAY-K3",
+    "name": "Raycore 3-Light Kit",
+    "description": "All-in-one kit with three 100W bi-color COB lights, stands, and softboxes.",
+    "price": 999.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 20,
+    "brand": "Raycore",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 14.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 80.0,
+      "width": 30.0,
+      "height": 30.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "led",
+      "video light",
+      "kit",
+      "studio",
+      "bi-color",
+      "spotlight"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 55,
+    "gtin": "0009988776711"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000102",
+    "sku": "LGT-CIN-DOME1",
+    "name": "Cinesun Pro Dome",
+    "description": "Large 35-inch dome softbox for Bowens mount lights. Includes grid.",
+    "price": 179.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 60,
+    "brand": "Cinesun",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 2.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 90.0,
+      "width": 90.0,
+      "height": 60.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "accessory",
+      "softbox",
+      "modifier",
+      "studio"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 73,
+    "gtin": "0009988776712"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000103",
+    "sku": "LGT-VEX-S1",
+    "name": "Vexil Light Stand S1",
+    "description": "Compact, lightweight aluminum light stand. 7-foot max height.",
+    "price": 45.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 300,
+    "brand": "Vexil",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 60.0,
+      "width": 8.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "accessory",
+      "stand",
+      "travel"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 142,
+    "gtin": "0009988776713"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000104",
+    "sku": "LGT-KIL-FR10",
+    "name": "KiloLux Fresnel 10X",
+    "description": "10-inch Fresnel lens attachment for KiloLux COB lights. Massively increases output.",
+    "price": 349.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 24,
+    "brand": "KiloLux",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 4.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 30.0,
+      "height": 25.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "accessory",
+      "modifier",
+      "fresnel",
+      "pro"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 21,
+    "gtin": "0009988776714"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000105",
+    "sku": "LGT-SOL-V150",
+    "name": "Solara V-Mount 150Wh",
+    "description": "High-capacity 150Wh V-Mount battery for powering pro lights and cameras.",
+    "price": 279.0,
+    "currency": "USD",
+    "salePrice": 259.0,
+    "inStock": true,
+    "stockQuantity": 55,
+    "brand": "Solara",
+    "category": "Video Lighting",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.9,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 10.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "accessory",
+      "battery",
+      "v-mount",
+      "pro"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 67,
+    "gtin": "0009988776715"
+  }
+]

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}{{ product.name }} — Demo{% endblock %}
+
+{% block content %}
+  <div id="product-detail" class="row g-4">
+    <div class="col-md-6 product-media">
+      <div class="product-media__placeholder bg-light rounded d-flex align-items-center justify-content-center" style="height:320px;">
+        <span class="text-muted">No image</span>
+      </div>
+    </div>
+    <div class="col-md-6 product-main">
+      <h2 id="product-title" class="product-title">{{ product.name }}</h2>
+      <p id="product-meta" class="product-meta small text-muted mb-1">SKU: <span class="meta-sku">{{ product.sku }}</span> &middot; Brand: <span class="meta-brand">{{ product.brand }}</span> &middot; Category: <a class="meta-category" href="/products?category={{ product.category|urlencode }}">{{ product.category }}</a></p>
+      <p id="product-price" class="product-price text-primary fs-4 fw-semibold">
+        {% if product.salePrice %}
+          <span class="text-decoration-line-through text-muted me-2">{{ product.currency }} {{ '%.2f'|format(product.price) }}</span>
+          <span>{{ product.currency }} {{ '%.2f'|format(product.salePrice) }}</span>
+        {% else %}
+          {{ product.currency }} {{ '%.2f'|format(product.price) }}
+        {% endif %}
+      </p>
+      <p id="product-stock" class="text-muted">{% if product.inStock %}In stock (<span class="stock-qty">{{ product.stockQuantity }}</span>){% else %}Out of stock{% endif %}</p>
+      <p id="product-desc">{{ product.description }}</p>
+
+      <ul id="product-specs" class="list-unstyled small product-specs">
+        <li class="spec-weight">Weight: <span class="spec-value">{{ product.weight }} {{ product.weightUnit }}</span></li>
+        <li class="spec-dimensions">Dimensions: <span class="spec-value">{{ product.dimensions.length }} x {{ product.dimensions.width }} x {{ product.dimensions.height }} {{ product.dimensions.unit }}</span></li>
+        <li class="spec-gtin">GTIN: <span class="spec-value">{{ product.gtin }}</span></li>
+        <li class="spec-rating">Rating: <span class="spec-value">{{ product.averageRating }}</span> (<span class="spec-value">{{ product.reviewCount }}</span> reviews)</li>
+      </ul>
+
+      <div id="product-tags" class="mb-3 product-tags">
+        {% for t in product.tags %}
+          <span class="badge badge--tag bg-light text-primary border me-1">{{ t }}</span>
+        {% endfor %}
+      </div>
+
+      <p class="small text-muted">This is a demo listing — no checkout is available.</p>
+    </div>
+  </div>
+
+  <p class="mt-4"><a href="/products">&larr; Back to products</a></p>
+{% endblock %}
