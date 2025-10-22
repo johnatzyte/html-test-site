@@ -1,0 +1,10 @@
+:80 {
+    reverse_proxy web:5000
+
+    @badbots {
+        header_regexp User-Agent (?i)(bot|crawl|spider|slurp|python-requests|curl|wget|scrapy|nmap|zgrab|googlebot|bingbot|yandexbot|ahrefsbot|semrushbot|dotbot|majestic-12)
+    }
+
+    respond @badbots 403
+
+}
