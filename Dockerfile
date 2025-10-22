@@ -30,7 +30,7 @@ COPY . /app
 RUN uv sync --locked
 
 # Expose port
-EXPOSE 8000
+#EXPOSE 8000
 
 # Run with gunicorn + uvicorn worker
-CMD ["uv", "run","gunicorn", "-w", "4", "main:app", "-b", "0.0.0.0:8000"]
+#CMD ["uv", "run","gunicorn", "-w", "4", "main:app", "-b", "0.0.0.0:8000"]
