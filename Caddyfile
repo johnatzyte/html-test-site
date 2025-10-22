@@ -1,5 +1,5 @@
+
 :80 {
-    reverse_proxy web:5000
 
     @badbots {
         header_regexp User-Agent (?i)(bot|crawl|spider|slurp|python-requests|curl|wget|scrapy|nmap|zgrab|googlebot|bingbot|yandexbot|ahrefsbot|semrushbot|dotbot|majestic-12)
@@ -7,4 +7,22 @@
 
     respond @badbots 403
 
+    header {
+        # Prevents clickjacking
+        X-Frame-Options "SAMEORIGIN"
+        
+        # Prevents MIME-sniffing
+        X-Content-Type-Options "nosniff"
+        
+        # Controls what resources can be loaded
+        #Content-Security-Policy "default-src 'self';"
+        
+        # Enforces HTTPS
+        Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+        
+        # Don't advertise your server software
+        -Server
+    }
+
+    reverse_proxy web:5000
 }
